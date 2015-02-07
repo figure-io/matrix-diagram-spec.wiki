@@ -1,5 +1,12 @@
 The `meta` specification includes any information associated with a [matrix diagram](https:/github.com/figure-io/polymer-matrix-diagram) that is not essential for understanding the diagram itself. For example, a diagram `title` and `description`, while possibly useful in placing the diagram in context, are not essential for reading and understanding the diagram.
 
+``` javascript
+var spec = {
+	...,
+	'meta': {...},
+	....
+};
+```
 
 ### title
 

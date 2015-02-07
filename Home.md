@@ -51,13 +51,30 @@ spec.type = 'matrix-diagram';
 
 
 <a name="spec-meta"></a>
-### spec.meta
+### [spec.meta](https://github.com/figure-io/matrix-diagram-spec/wiki/meta)
 
 The `meta` specification includes any information associated with a matrix diagram that is not essential for understanding the diagram itself. For example, a diagram `title` and `description`, while possibly useful in placing the diagram in context, are not essential for reading and understanding the diagram.
 
 ``` javascript
-var meta = spec.meta;
+spec.meta = {...};
 ```
+
+Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/meta) for the complete meta specification.
+
+
+<a name="spec-data"></a>
+### spec.data
+
+The `data` field specifies the data sources from which to generate the matrix diagram. The value must be an `array`.
+
+The specification may include multiple data sources, each of a different type.
+
+``` javascript
+spec.data = [...];
+```
+
+Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/data) for the complete data specification.
+
 
 
 
