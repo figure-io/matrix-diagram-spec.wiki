@@ -1,4 +1,4 @@
-The following is a template specification, which includes hints as to data values and their required types. For detailed documentation of each field and its requirements, consult the relevant wiki pages. 
+The following is a specification template, which includes hints as to data values and their required types. For detailed documentation of each field and its requirements, consult the relevant wiki pages. 
 
 
 ``` javascript

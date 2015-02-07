@@ -20,6 +20,22 @@ The specification may include multiple data sources, each of a different type. T
 An inline data source embeds diagram data directly in the matrix diagram specification.
 
 ``` javascript
+spec = {
+	...,
+	'data': [
+		{
+			'name': '...',
+			'description': '...',
+			'rownames': [],
+			'colnames': [],
+			'values': [[],...],
+			'transforms': [{..}]
+		},
+		...
+	],
+	...
+};
+
 var d = spec.data[ i ];
 ```
 
@@ -112,6 +128,22 @@ Note: transforms are generator/data-pipeline specific. Transform parameters requ
 A url data source specifies how to access a remote dataset for inclusion in the [matrix diagram](https://github.com/figure-io/polymer-matrix-diagram).
 
 ``` javascript
+spec = {
+	...,
+	'data': [
+		...,
+		{
+			'name': '...',
+			'description': '...',
+			'url': '...',
+			'format': {...},
+			'transforms': [{..}]
+		},
+		...
+	],
+	...
+};
+
 var d = spec.data[ j ];
 ```
 
@@ -150,7 +182,14 @@ d.url = '127.0.0.0.1:8080/path/to/data';
 The format specification provides information to parsers as to how a parser should handle accessed data. 
 
 ``` javascript
-d.format = {...};
+d.format = {
+	'type': '',
+	'fields': {
+		'rownames': '...',
+		'colnames': '...',
+		'values': '...'
+	}
+};
 ```
 
 #### d.format.type
@@ -211,6 +250,20 @@ Note: transforms are generator/data-pipeline specific. Transform parameters requ
 A source data item references another named data item in the diagram specification.
 
 ``` javascript
+spec = {
+	...,
+	'data': [
+		...,
+		{
+			'name': '...',
+			'description': '...',
+			'source': '...',
+			'transforms': [{..}]
+		}
+	],
+	...
+};
+
 var d = spec.data[ k ];
 ```
 
