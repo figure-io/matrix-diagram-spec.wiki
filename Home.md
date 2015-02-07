@@ -1,4 +1,4 @@
-<!-- --- title: Matrix Diagram Specification -->
+# Matrix Diagram Specification
 ## Matrix Diagram Specification
 
 This wiki documents a specification for [matrix diagrams](https://github.com/figure-io/polymer-matrix-diagram). The specification is comprised of several sub-specifications, which are documented here and in respective wiki pages.
