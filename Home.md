@@ -1,3 +1,63 @@
 ## Matrix Diagram Specification
 
-Details.
+This wiki documents a specification for [matrix diagrams](https://github.com/figure-io/polymer-matrix-diagram). The specification is comprised of several sub-specifications, which are documented here and in respective wiki pages.
+
+Unless otherwise noted, all fields are __mandatory__.
+
+
+## Specification
+
+The sub-specifications are as follows...
+
+``` javascript
+var spec = {
+	'name': '...',
+	'type': '...',
+	'meta': {...},
+	'data': [...],
+	'canvas': {...},
+	'scales': {...},
+	'axes': {...},
+	'marks': [...],
+	'legend': {...},
+	'brushes': {...},
+	'transitions': {...},
+	'interactions': {...},
+	'settings': {...}
+};
+```
+
+
+<a name="spec-name"></a>
+### spec.name
+
+A unique chart specification `name`. The value should be a `string` and should serve as a unique identifier for the specification.
+
+``` javascript
+spec.name = 'matrix-diagram-1234';
+```
+
+TODO: consider replacing this with `id`.
+
+
+<a name="spec-type"></a>
+### spec.type
+
+The chart specification `type`. The only accepted value for a matrix diagram specification is `matrix-diagram`. Providing this field unambiguously indicates that the specification applies to matrix diagrams.
+
+``` javascript
+spec.type = 'matrix-diagram';
+```
+
+
+<a name="spec-meta"></a>
+### spec.meta
+
+The `meta` specification includes any information associated with a matrix diagram that is not essential for understanding the diagram itself. For example, a diagram `title` and `description`, while possibly useful in placing the diagram in context, are not essential for reading and understanding the diagram.
+
+``` javascript
+var meta = spec.meta;
+```
+
+
+
