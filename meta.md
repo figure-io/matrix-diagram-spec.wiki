@@ -3,7 +3,10 @@ The `meta` specification includes any information associated with a [matrix diag
 ``` javascript
 var spec = {
 	...,
-	'meta': {...},
+	'meta': {
+		'title': '',
+		'description': ''
+	},
 	....
 };
 ```
@@ -13,7 +16,7 @@ var spec = {
 [__optional__] The matrix diagram `title`. The value should be a `string`. 
 
 ``` javascript
-meta.title = 'My Matrix Diagram';
+spec.meta.title = 'My Matrix Diagram';
 ```
 
 Note: as the chart `title` is optional, a matrix diagram generator may choose not to support its inclusion in the generated graphic.
@@ -24,7 +27,7 @@ Note: as the chart `title` is optional, a matrix diagram generator may choose no
 [__optional__] A description of the diagram and its contents. A common use for the description would be as a figure caption. The value should be a `string`.
 
 ``` javascript
-meta.description = 'This diagram provides an alternative to force diagrams when displaying network data.';
+spec.meta.description = 'This diagram provides an alternative to force diagrams when displaying network data.';
 ```
 
 Note: as the chart `description` is optional, a matrix diagram generator may choose not to support its inclusion in the generated graphic.

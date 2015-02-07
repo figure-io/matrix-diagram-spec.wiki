@@ -28,7 +28,7 @@ var spec = {
 ```
 
 
-<a name="spec-name"></a>
+<a name="name"></a>
 ### spec.name
 
 A unique chart specification `name`. The value should be a `string` and should serve as a unique identifier for the specification.
@@ -40,7 +40,7 @@ spec.name = 'matrix-diagram-1234';
 TODO: consider replacing this with `id`.
 
 
-<a name="spec-type"></a>
+<a name="type"></a>
 ### spec.type
 
 The chart specification `type`. The only accepted value for a matrix diagram specification is `matrix-diagram`. Providing this field unambiguously indicates that the specification applies to matrix diagrams.
@@ -50,7 +50,7 @@ spec.type = 'matrix-diagram';
 ```
 
 
-<a name="spec-meta"></a>
+<a name="meta"></a>
 ### [spec.meta](https://github.com/figure-io/matrix-diagram-spec/wiki/meta)
 
 The `meta` specification includes any information associated with a matrix diagram that is not essential for understanding the diagram itself. For example, a diagram `title` and `description`, while possibly useful in placing the diagram in context, are not essential for reading and understanding the diagram.
@@ -62,7 +62,7 @@ spec.meta = {...};
 Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/meta) for the complete meta specification.
 
 
-<a name="spec-data"></a>
+<a name="data"></a>
 ### [spec.data](https://github.com/figure-io/matrix-diagram-spec/wiki/data)
 
 The `data` field specifies the data sources from which to generate the matrix diagram. The value must be an `array`.
@@ -77,7 +77,7 @@ Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/da
 
 
 
-<a name="spec-canvas"></a>
+<a name="canvas"></a>
 ### [spec.canvas](https://github.com/figure-io/matrix-diagram-spec/wiki/canvas)
 
 The [`canvas`](https://github.com/figure-io/chart-metadata-terms) (i.e., the available area in which to draw chart elements and encode data values) specification stipulates the matrix diagram layout.
@@ -90,4 +90,16 @@ Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/ca
 
 
 
+<a name="scales"></a>
+### [spec.scales](https://github.com/figure-io/matrix-diagram-spec/wiki/scales)
+
+
+
+
+
+``` javascript
+spec.scales = {...};
+```
+
+Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/scales) for the complete scales specification.
 
