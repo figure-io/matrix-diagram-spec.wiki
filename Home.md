@@ -103,3 +103,108 @@ spec.scales = {...};
 
 Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/scales) for the complete scales specification.
 
+
+
+<a name="axes"></a>
+### [spec.axes](https://github.com/figure-io/matrix-diagram-spec/wiki/axes)
+
+
+
+
+
+``` javascript
+spec.axes = {...};
+```
+
+Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/axes) for the complete axes specification.
+
+
+
+<a name="marks"></a>
+### [spec.marks](https://github.com/figure-io/matrix-diagram-spec/wiki/marks)
+
+
+
+
+
+``` javascript
+spec.marks = [...];
+```
+
+Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/marks) for the complete marks specification.
+
+
+
+<a name="legend"></a>
+### [spec.legend](https://github.com/figure-io/matrix-diagram-spec/wiki/legend)
+
+
+
+
+
+``` javascript
+spec.legemd = {...};
+```
+
+Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/legend) for the complete legend specification.
+
+
+
+<a name="brushes"></a>
+### [spec.brushes](https://github.com/figure-io/matrix-diagram-spec/wiki/brushes)
+
+
+
+
+
+``` javascript
+spec.brushes = {...};
+```
+
+Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/brushes) for the complete brushes specification.
+
+
+
+<a name="transitions"></a>
+### [spec.transitions](https://github.com/figure-io/matrix-diagram-spec/wiki/transitions)
+
+
+
+
+
+``` javascript
+spec.transitions = {...};
+```
+
+Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/transitions) for the complete transitions specification.
+
+
+
+
+<a name="interactions"></a>
+### [spec.interactions](https://github.com/figure-io/matrix-diagram-spec/wiki/interactions)
+
+
+
+
+
+``` javascript
+spec.interactions = {...};
+```
+
+Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/interactions) for the complete interactions specification.
+
+
+
+<a name="settings"></a>
+### [spec.settings](https://github.com/figure-io/matrix-diagram-spec/wiki/settings)
+
+
+
+
+
+``` javascript
+spec.settings = {...};
+```
+
+Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/settings) for the complete settings specification.
