@@ -1,4 +1,4 @@
-The `data` specifications includes the data sources from which to generate the matrix diagram. The value must be an `array`.
+The `data` specification includes the data sources from which to generate the [matrix diagram](https://github.com/figure-io/polymer-matrix-diagram). The value must be an `array`.
 
 ``` javascript
 var spec = {
@@ -14,6 +14,7 @@ var spec = {
 
 The specification may include multiple data sources, each of a different type. The following data source types are permitted...
 
+---
 ## inline
 
 An inline data source embeds diagram data directly in the matrix diagram specification.
@@ -105,7 +106,7 @@ Note: transforms are generator/data-pipeline specific. Transform parameters requ
 
 
 
-
+---
 ## URL
 
 A url data source specifies how to access a remote dataset for inclusion in the [matrix diagram](https://github.com/figure-io/polymer-matrix-diagram).
@@ -139,7 +140,7 @@ d.description = 'Data accessed via the XYZ api.';
 The `url` from which to access the diagram data. The `url` must be a valid URI.
 
 ``` javascript
-d.url = '127.0.0.0.1:8080/';
+d.url = '127.0.0.0.1:8080/path/to/data';
 ```
 
 
@@ -149,24 +150,24 @@ d.url = '127.0.0.0.1:8080/';
 The format specification provides information to parsers as to how a parser should handle accessed data. 
 
 ``` javascript
-var fmt = d.format;
+d.format = {...};
 ```
 
-#### fmt.type
+#### d.format.type
 
 The format specification must include a `type` field having possible values: `json`, `csv`, or `tsv`.
 
 ``` javascript
-fmt.type = 'csv';
+d.format.type = 'csv';
 ```
 
 
-#### fmt.fields
+#### d.format.fields
 
 [__optional__] For `json` data, the `fields` property allows JSON paths to be mapped to the canonical data fields (i.e., `rownames`, `colnames`, and `values`). If a canonical field is not provided, a parser should assume that the JSON path directly maps to the canonical field. For example,
 
 ``` javascript
-fmt.fields = {
+d.format.fields = {
 	'rownames': 'rows',
 	'colnames': 'cols',
 	'values': 'vals'
@@ -204,7 +205,7 @@ Note: transforms are generator/data-pipeline specific. Transform parameters requ
 
 
 
-
+---
 ## source
 
 A source data item references another named data item in the diagram specification.
@@ -242,12 +243,12 @@ d.source = '1234';
 ```
 
 <a name="source-transforms"></a>
-### data.transforms
+### d.transforms
 
 [__optional__] An `array` of transformations to apply to the data. Each transform should be an `object` with a `type` field, indicating the type of transform to be performed.
 
 ``` javascript
-data.transforms = [
+d.transforms = [
 	{'type': 'transform1',...},
 	{'type': 'transform2',...},
 	...
