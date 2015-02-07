@@ -63,7 +63,7 @@ Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/me
 
 
 <a name="spec-data"></a>
-### spec.data
+### [spec.data](https://github.com/figure-io/matrix-diagram-spec/wiki/data)
 
 The `data` field specifies the data sources from which to generate the matrix diagram. The value must be an `array`.
 
@@ -74,6 +74,19 @@ spec.data = [...];
 ```
 
 Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/data) for the complete data specification.
+
+
+
+<a name="spec-canvas"></a>
+### [spec.canvas](https://github.com/figure-io/matrix-diagram-spec/wiki/canvas)
+
+The [`canvas`](https://github.com/figure-io/chart-metadata-terms) (i.e., the available area in which to draw chart elements and encode data values) specification stipulates the matrix diagram layout.
+
+``` javascript
+spec.canvas = {...};
+```
+
+Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/canvas) for the complete canvas specification.
 
 
 
