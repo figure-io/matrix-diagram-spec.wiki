@@ -1,2 +1,3 @@
 ## Matrix Diagram Specification
 
+Details.
