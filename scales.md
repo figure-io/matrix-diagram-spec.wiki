@@ -4,7 +4,10 @@ The scales specification defines how data should be mapped to visual encodings; 
 var spec = {
 	...,
 	'scales': {
-
+		'x': {...},
+		'y': {...},
+		'z': {...},
+		'color': {...}
 	},
 	...
 };
