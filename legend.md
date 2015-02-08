@@ -18,7 +18,7 @@ The specification includes 2 legend entries: `fill` and `fillOpacity`.
 ---
 ### fill
 
-The `fill` specification defines legend entry data which describes the significance of fill color variation.
+[__optional__] The `fill` specification defines legend entry data which describes the significance of fill color variation.
 
 ``` javascript
 var spec = {
@@ -50,7 +50,7 @@ fill.label = 'cohorts';
 ---
 ### fillOpacity
 
-The `fillOpacity` specification defines legend entry data which describes the significance of fill opacity variation.
+[__optional__] The `fillOpacity` specification defines legend entry data which describes the significance of fill opacity variation.
 
 ``` javascript
 var spec = {
@@ -71,7 +71,7 @@ var opacity = spec.legend.fillOpacity;
 <a name="opacity-label"></a>
 ### opacity.label
 
-Specifies the legend entry `label` required for interpreting 'fill opacity'. The `label` value must be a `string`.
+Specifies the legend entry `label` required for interpreting `fill opacity`. The `label` value must be a `string`.
 
 ``` javascript
 opacity.label = 'correlation';
