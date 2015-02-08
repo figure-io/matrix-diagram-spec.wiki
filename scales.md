@@ -20,7 +20,7 @@ The specification includes 4 different scales: `x`, `y`, `z`, and `color`.
 
 The x-scale defines how columns should be mapped to pixel values. 
 
-```
+``` javascript
 var spec = {
 	...,
 	'scales': 
@@ -84,7 +84,7 @@ x.range = 'width';
 
 The y-scale defines how rows should be mapped to pixel values. 
 
-```
+``` javascript
 var spec = {
 	...,
 	'scales': 
@@ -148,7 +148,7 @@ y.range = 'height';
 
 The z-scale defines how data values should be mapped to fill opacities. 
 
-```
+``` javascript
 var spec = {
 	...,
 	'scales': 
@@ -270,7 +270,7 @@ The maximum value must be between `0` and `1`.
 
 The color-scale defines how data values should be mapped to fill colors. 
 
-```
+``` javascript
 var spec = {
 	...,
 	'scales': 
