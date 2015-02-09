@@ -18,7 +18,7 @@ var settings = spec.settings;
 <a name="autoresize"></a>
 ### settings.autoResize
 
-Specifies whether a matrix diagram should automatically resize whenever the view container (e.g., browser `window`) resizes. The setting value must be a `boolean`.
+[__optional__] Specifies whether a matrix diagram should automatically resize whenever the view container (e.g., browser `window`) resizes. The setting value must be a `boolean`.
 
 ``` javascript
 setting.autoResize = true;
@@ -28,7 +28,7 @@ setting.autoResize = true;
 <a name="autoupdate"></a>
 ### settings.autoUpdate
 
-Specifies whether a matrix diagram should whenever a diagram setting changes. The setting value must be a `boolean`.
+[__optional__] Specifies whether a matrix diagram should whenever a diagram setting changes. The setting value must be a `boolean`.
 
 ``` javascript
 setting.autoUpdate = true;
@@ -38,7 +38,7 @@ setting.autoUpdate = true;
 <a name="transitions"></a>
 ### settings.transitions
 
-The `transitions` sub-specification defines transition settings.
+[__optional__] The `transitions` sub-specification defines transition settings.
 
 
 ``` javascript
@@ -50,7 +50,7 @@ settings.transitions = {
 <a name="transitions-duration"></a>
 #### settings.transitions.duration
 
-Specifies the diagram transition `duration` in milliseconds.
+[__optional__] Specifies the diagram transition `duration` in milliseconds.
 
 ``` javascript
 settings.transitions.duration = 1000; // 1 sec
@@ -61,7 +61,7 @@ settings.transitions.duration = 1000; // 1 sec
 <a name="interactions"></a>
 ### settings.interactions
 
-The `interactions` sub-specification defines possible interaction settings; e.g., user initiated sorting, brushing, resizing, etc.
+[__optional__] The `interactions` sub-specification defines possible interaction settings; e.g., user initiated sorting, brushing, resizing, etc.
 
 
 ``` javascript
@@ -79,7 +79,7 @@ settings.interactions = {
 <a name="interactions-brushable"></a>
 #### settings.interactions.brushable
 
-Specifies if a diagram should be `brushable`. The setting value must be a `boolean`.
+[__optional__] Specifies if a diagram should be `brushable`. The setting value must be a `boolean`.
 
 ``` javascript
 settings.interactions.brushable = true;
@@ -89,7 +89,7 @@ settings.interactions.brushable = true;
 <a name="interactions-brushableRows"></a>
 #### settings.interactions.brushableRows
 
-Specifies if a diagram should have a brushable y-axis. The setting value must be a `boolean`.
+[__optional__] Specifies if a diagram should have a brushable y-axis. The setting value must be a `boolean`.
 
 ``` javascript
 settings.interactions.brushableRows = true;
@@ -99,7 +99,7 @@ settings.interactions.brushableRows = true;
 <a name="interactions-brushableCols"></a>
 #### settings.interactions.brushableCols
 
-Specifies if a diagram should have a brushable x-axis. The setting value must be a `boolean`.
+[__optional__] Specifies if a diagram should have a brushable x-axis. The setting value must be a `boolean`.
 
 ``` javascript
 settings.interactions.brushableCols = true;
@@ -109,7 +109,7 @@ settings.interactions.brushableCols = true;
 <a name="interactions-sortableRows"></a>
 #### settings.interactions.sortableRows
 
-Specifies if a diagram should have sortable rows. The setting value must be a `boolean`.
+[__optional__] Specifies if a diagram should have sortable rows. The setting value must be a `boolean`.
 
 ``` javascript
 settings.interactions.sortableRows = true;
@@ -119,7 +119,7 @@ settings.interactions.sortableRows = true;
 <a name="interactions-sortableCols"></a>
 #### settings.interactions.sortableCols
 
-Specifies if a diagram should have sortable columns. The setting value must be a `boolean`.
+[__optional__] Specifies if a diagram should have sortable columns. The setting value must be a `boolean`.
 
 ``` javascript
 settings.interactions.sortableCols = true;
@@ -129,7 +129,7 @@ settings.interactions.sortableCols = true;
 <a name="interactions-resizable"></a>
 #### settings.interactions.resizable
 
-Specifies if a diagram can be manually resized. The setting value must be a `boolean`.
+[__optional__] Specifies if a diagram can be manually resized. The setting value must be a `boolean`.
 
 ``` javascript
 settings.interactions.resizable = true;
