@@ -42,7 +42,7 @@ var d = spec.data[ i ];
 <a name="inline-name"></a>
 ### d.name
 
-A unique `name` for the data. The `name` must be a `string` and will be referenced by other specification elements.
+A unique `name` for the data. The `name` must be a `string` and serves as a reference for other specification elements.
 
 ``` javascript
 d.name = '1234';
