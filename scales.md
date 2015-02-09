@@ -277,10 +277,7 @@ var spec = {
 		'color': {
 			'type': 'ordinal',
 			'description': '...',
-			'domain': {
-				'min': null,
-				'max': null
-			},
+			'domain': [],
 			'range': []
 		}
 	},
@@ -313,33 +310,10 @@ color.description = 'Maps data values to fill colors.';
 <a name="color-domain"></a>
 ### color.domain
 
-Specifies the scale `domain`. The `domain` has two fields: `min` and `max`.
+Specifies the scale `domain`. The `domain` should be a unique list of possible data values. If set to an empty `array`, the diagram generator should compute the domain from the data values.
 
 ``` javascript
-color.domain = {
-	'min': null,
-	'max': null
-};
-```
-
-
-<a name="color-domain-min"></a>
-#### color.domain.min
-
-Specifies the minimum color-value limit. If set to `null`, the limit is computed from the data values.
-
-``` javascript
-color.domain.min = 0;
-```
-
-
-<a name="color-domain-max"></a>
-#### color.domain.max
-
-Specifies the maximum color-value limit. If set to `null`, the limit is computed from the data values.
-
-``` javascript
-color.domain.max = 1;
+color.domain = [ 0, 0.5, 1 ];
 ```
 
 

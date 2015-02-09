@@ -89,10 +89,7 @@ The following is a specification template, which includes hints as to data value
 		"color": {
 			"type": "ordinal",
 			"description": "{{ maps data values to colors }}",
-			"domain": {
-				"min": null,
-				"max": null
-			},
+			"domain": [],
 			"range": []
 		}
 	},
