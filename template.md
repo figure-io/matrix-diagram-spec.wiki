@@ -131,6 +131,14 @@ The following is a specification template, which includes hints as to data value
 			}
 		}
 	],
+	"legend": {
+		"fill": {
+			"label": "{{ entry_label }}"
+		},
+		"fillOpacity": {
+			"label": "{{ entry_label }}"
+		}
+	},
 	"brushes": {
 		"x": {
 			"data": {
@@ -153,28 +161,20 @@ The following is a specification template, which includes hints as to data value
 			}
 		}
 	},
-	"legend": {
-		"fill": {
-			"label": "{{ entry_label }}"
-		},
-		"fillOpacity": {
-			"label": "{{ entry_label }}"
-		}
-	},
-	"transitions": {
-		"duration": 2500
-	},
-	"interactions": {
-		"brushable": false,
-		"brushableRows": false,
-		"brushableCols": false,
-		"sortableRows": false,
-		"sortableCols": false,
-		"resizable": false
-	},
 	"settings": {
 		"autoResize": true,
-		"autoUpdate": true
+		"autoUpdate": true,
+		"transitions": {
+			"duration": 2500
+		},
+		"interactions": {
+			"brushable": false,
+			"brushableRows": false,
+			"brushableCols": false,
+			"sortableRows": false,
+			"sortableCols": false,
+			"resizable": false
+		}
 	}
 };
 ```

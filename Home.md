@@ -28,8 +28,6 @@ var spec = {
 	'marks': [...],
 	'legend': {...},
 	'brushes': {...},
-	'transitions': {...},
-	'interactions': {...},
 	'settings': {...}
 };
 ```
@@ -44,13 +42,12 @@ A unique chart specification `name`. The value should be a `string` and should s
 spec.name = 'matrix-diagram-1234';
 ```
 
-TODO: consider replacing this with `id`.
 
 
 <a name="type"></a>
 ### spec.type
 
-The chart specification `type`. The only accepted value for a matrix diagram specification is `matrix-diagram`. Providing this field unambiguously indicates that the specification applies to matrix diagrams.
+The chart specification `type`. The only accepted value for a matrix diagram specification is `matrix-diagram`. Providing this field unambiguously indicates that the specification applies to [matrix diagrams](https://github.com/figure-io/polymer-matrix-diagram).
 
 ``` javascript
 spec.type = 'matrix-diagram';
@@ -154,7 +151,7 @@ Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/le
 <a name="brushes"></a>
 ### [spec.brushes](https://github.com/figure-io/matrix-diagram-spec/wiki/brushes)
 
-The brushes specification defines how axis brushes are associated with diagram data.
+[__optional__] The brushes specification defines how axis brushes are associated with diagram data.
 
 
 ``` javascript
@@ -165,39 +162,11 @@ Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/br
 
 
 
-<a name="transitions"></a>
-### [spec.transitions](https://github.com/figure-io/matrix-diagram-spec/wiki/transitions)
-
-The transitions specification defines transition settings.
-
-
-``` javascript
-spec.transitions = {...};
-```
-
-Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/transitions) for the complete transitions specification.
-
-
-
-
-<a name="interactions"></a>
-### [spec.interactions](https://github.com/figure-io/matrix-diagram-spec/wiki/interactions)
-
-The interactions specification defines possible interaction settings; e.g., user initiated sorting, brushing, resizing, etc.
-
-
-``` javascript
-spec.interactions = {...};
-```
-
-Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/interactions) for the complete interactions specification.
-
-
 
 <a name="settings"></a>
 ### [spec.settings](https://github.com/figure-io/matrix-diagram-spec/wiki/settings)
 
-The settings specification defines additional matrix diagram settings tailored to diagram generators.
+[__optional__] The settings specification defines additional matrix diagram settings specific to diagram generators.
 
 
 ``` javascript
