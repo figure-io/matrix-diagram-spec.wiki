@@ -13,7 +13,7 @@ var spec = {
 };
 ```
 
-The specification defines two brushes, `x` and `y`, which are `axis` brushes, but additional brushes are permitted.
+The specification defines two brushes, `x` and `y`, which are intended as `axis` brushes, but additional brushes are permitted.
 
 ---
 ## x
