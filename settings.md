@@ -50,7 +50,7 @@ settings.transitions = {
 <a name="transitions-duration"></a>
 #### settings.transitions.duration
 
-[__optional__] Specifies the diagram transition `duration` in milliseconds.
+[__optional__] Specifies the diagram transition `duration` in milliseconds. The setting value must be `numeric`.
 
 ``` javascript
 settings.transitions.duration = 1000; // 1 sec
