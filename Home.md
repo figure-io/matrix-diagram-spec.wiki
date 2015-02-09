@@ -2,7 +2,14 @@
 
 This wiki documents a specification for [matrix diagrams](https://github.com/figure-io/polymer-matrix-diagram). The specification is comprised of several sub-specifications, which are documented here and in respective wiki pages.
 
-Unless otherwise noted, all fields are __mandatory__.
+The specification has two intentions:
+
+1. 	as a documentation format for matrix diagrams
+2. 	as a standard matrix diagram generators should implement
+
+The advantage of such a specification is portability from one matrix diagram implementation to another. While design details may differ, e.g., default colors, mark sizes, etc, the basic essence of a matrix diagram (i.e., data representation fidelity) should be consistent across implementations. Thus, the broader aim of this specification is to provide an interchange format capable of facilitating cross-implementation interoperability.
+
+What follows is the specification broken down into its sub-specifications. Unless otherwise noted, all fields are __mandatory__.
 
 
 ## Specification
