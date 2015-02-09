@@ -13,7 +13,7 @@ var spec = {
 };
 ```
 
-The specification defines two brushes, `x` and `y`, which are `axis` brushes, but additional brushes can be provided.
+The specification defines two brushes, `x` and `y`, which are `axis` brushes, but additional brushes are permitted.
 
 ---
 ## x
@@ -81,7 +81,7 @@ Note: transforms are generator/data-pipeline specific. Transform parameters requ
 ---
 ## y
 
-Specification for an y-axis brush.
+Specification for a y-axis brush.
 
 ``` javascript
 var spec = {
