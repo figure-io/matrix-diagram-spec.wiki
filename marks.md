@@ -41,7 +41,7 @@ var mark = spec.marks[ 0 ];
 <a name="rect-name"></a>
 ### mark.name
 
-A unique `name` for the mark. The `name` must be a `string` and serves as a reference for other specification elements.
+A unique `name` for the mark. The `name` must be a `string` and serves as a reference to be used by other specification elements.
 
 ``` javascript
 mark.name = 'correlation values';
@@ -75,7 +75,11 @@ Sub-specification which specifies the data associated with the mark.
 ``` javascript
 mark.data = {
 	'name': '...',
-	'transforms': [...]
+	'transforms': [
+		{...},
+		{...},
+		...
+	]
 };
 ```
 
@@ -192,7 +196,7 @@ mark.properties.fillOpacity.field = 1;
 This would correspond to a value accessor
 
 ``` javascript
-function fill( d, i ) {
+function fillOpacity( d, i ) {
 	return d[ 1 ];
 };
 ```
