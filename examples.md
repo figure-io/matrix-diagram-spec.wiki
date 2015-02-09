@@ -92,7 +92,7 @@ The following is an example [matrix diagram](https://github.com/figure-io/polyme
 		"color": {
 			"type": "ordinal",
 			"description": "",
-			"domain": [ 0, 0.5, 1 ],
+			"domain": [],
 			"range": [
 				"#eee",
 				"#ccc",
