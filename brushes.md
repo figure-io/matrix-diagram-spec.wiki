@@ -25,6 +25,7 @@ var spec = {
 	...,
 	'brushes': {
 		'x': {
+			'description': '...',
 			'data': {...}
 		},
 		...
@@ -33,6 +34,16 @@ var spec = {
 
 var x = spec.brushes.x;
 ```
+
+<a name="x-description"></a>
+### x.description
+
+[__optional__] Provides a brush description. The description must be a `string`.
+
+``` javascript
+x.description = 'Enables matrix diagram column pan and zoom.';
+```
+
 
 <a name="x-data"></a>
 ### x.data
@@ -89,6 +100,7 @@ var spec = {
 	'brushes': {
 		...,
 		'y': {
+			'description': '...',
 			'data': {...}
 		}
 	}
@@ -96,6 +108,16 @@ var spec = {
 
 var y = spec.brushes.y;
 ```
+
+<a name="y-description"></a>
+### y.description
+
+[__optional__] Provides a brush description. The description must be a `string`.
+
+``` javascript
+y.description = 'Enables matrix diagram row pan and zoom.';
+```
+
 
 <a name="y-data"></a>
 ### y.data
