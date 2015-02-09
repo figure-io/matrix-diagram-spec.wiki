@@ -1,34 +1,137 @@
-The settings specification defines additional [matrix diagram](https://github.com/figure-io/polymer-matrix-diagram) settings specific to diagram generators.
+The settings specification defines additional [matrix diagram](https://github.com/figure-io/polymer-matrix-diagram) settings specific to diagram generators. The settings documented here should not be assumed as standards. Generators may choose to not implement certain settings, especially those which are not applicable; e.g., a generator which outputs static matrix diagrams has no need for transitions or interactions. Generators which do generate interactive diagrams (e.g., browser-based) are __strongly__ encouraged to support the various sub-specifications listed below.
 
 
 ``` javascript
-spec.settings = {...};
+var spec = {
+	...,
+	'settings': {
+		'autoResize': false,
+		'autoUpdate': false,
+		'transitions': {...},
+		'interactions': {...}
+	}
+};
+
+var settings = spec.settings;
+```
+
+<a name="autoresize"></a>
+### settings.autoResize
+
+Specifies whether a matrix diagram should automatically resize whenever the view container (e.g., browser `window`) resizes. The setting value must be a `boolean`.
+
+``` javascript
+setting.autoResize = true;
+```
+
+
+<a name="autoupdate"></a>
+### settings.autoUpdate
+
+Specifies whether a matrix diagram should whenever a diagram setting changes. The setting value must be a `boolean`.
+
+``` javascript
+setting.autoUpdate = true;
 ```
 
 
 <a name="transitions"></a>
-### [spec.transitions](https://github.com/figure-io/matrix-diagram-spec/wiki/transitions)
+### settings.transitions
 
-The transitions specification defines transition settings.
+The `transitions` sub-specification defines transition settings.
 
 
 ``` javascript
-spec.transitions = {...};
+settings.transitions = {
+	'duration': 2500 // ms
+};
 ```
 
-Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/transitions) for the complete transitions specification.
+<a name="transitions-duration"></a>
+#### settings.transitions.duration
 
+Specifies the diagram transition `duration` in milliseconds.
+
+``` javascript
+settings.transitions.duration = 1000; // 1 sec
+```
 
 
 
 <a name="interactions"></a>
-### [spec.interactions](https://github.com/figure-io/matrix-diagram-spec/wiki/interactions)
+### settings.interactions
 
-The interactions specification defines possible interaction settings; e.g., user initiated sorting, brushing, resizing, etc.
+The `interactions` sub-specification defines possible interaction settings; e.g., user initiated sorting, brushing, resizing, etc.
 
 
 ``` javascript
-spec.interactions = {...};
+settings.interactions = {
+	'brushable': false,
+	'brushableRows': false,
+	'brushableCols': false,
+	'sortableRows': false,
+	'sortableCols': false,
+	'resizable': false
+};
 ```
 
-Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/interactions) for the complete interactions specification.
+
+<a name="interactions-brushable"></a>
+#### settings.interactions.brushable
+
+Specifies if a diagram should be `brushable`. The setting value must be a `boolean`.
+
+``` javascript
+settings.interactions.brushable = true;
+```
+
+
+<a name="interactions-brushableRows"></a>
+#### settings.interactions.brushableRows
+
+Specifies if a diagram should have a brushable y-axis. The setting value must be a `boolean`.
+
+``` javascript
+settings.interactions.brushableRows = true;
+```
+
+
+<a name="interactions-brushableCols"></a>
+#### settings.interactions.brushableCols
+
+Specifies if a diagram should have a brushable x-axis. The setting value must be a `boolean`.
+
+``` javascript
+settings.interactions.brushableCols = true;
+```
+
+
+<a name="interactions-sortableRows"></a>
+#### settings.interactions.sortableRows
+
+Specifies if a diagram should have sortable rows. The setting value must be a `boolean`.
+
+``` javascript
+settings.interactions.sortableRows = true;
+```
+
+
+<a name="interactions-sortableCols"></a>
+#### settings.interactions.sortableCols
+
+Specifies if a diagram should have sortable columns. The setting value must be a `boolean`.
+
+``` javascript
+settings.interactions.sortableCols = true;
+```
+
+
+<a name="interactions-resizable"></a>
+#### settings.interactions.resizable
+
+Specifies if a diagram can be manually resized. The setting value must be a `boolean`.
+
+``` javascript
+settings.interactions.resizable = true;
+```
+

@@ -151,7 +151,7 @@ Consult the wiki [page](https://github.com/figure-io/matrix-diagram-spec/wiki/le
 <a name="brushes"></a>
 ### [spec.brushes](https://github.com/figure-io/matrix-diagram-spec/wiki/brushes)
 
-[__optional__] The brushes specification defines how axis brushes are associated with diagram data.
+[__optional__] The brushes specification defines how brushes are associated with diagram data.
 
 
 ``` javascript
